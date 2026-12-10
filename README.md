@@ -58,6 +58,7 @@ Other lists:
 * [Duolingo French Podcast](https://podcast.duolingo.com/french)
 * [France Bienvenue](https://francebienvenue1.fr/) - Learn French with real conversations, transcription, and explanation.
 * [Litteratureaudio.com](https://www.litteratureaudio.com/) - free audio books from Des Livres à Lire et à Entendre, a non-profit association whose aim is to facilitate access to the joys of literature for everyone, particularly the blind and partially sighted.
+* [Library of Alexandria – Learn French](https://libraryofalexandria.com/pages/learn-french) - Classic books to read and listen to in French, side by side with English (or any of 25 languages), graded Easy to Challenging, with a free preview of every book.
 
 ## Websites
 
