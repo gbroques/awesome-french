@@ -71,6 +71,7 @@ Other lists:
 * [podcast francais facile](https://www.podcastfrancaisfacile.com/)
 * [Pokelingo](https://pokelingo.io/en/riddle/?lang=fr) - Daily Pokédex reading riddle: read an entry in French and guess the Pokémon in five tries.
 * [OwnSlides](https://ownslides.com/) - Speaking practice with an AI tutor and blind-matched voice calls with other learners, with pronunciation scored word by word.
+* [Lingo Arena](https://lingo-arena.com) - AI language-learning app for French (CEFR A1–C2), with level-matched vocabulary and grammar practice, a knowledge-point explanation for every question and real-time AI conversation in French with corrections.
 
 ## Courses
 
