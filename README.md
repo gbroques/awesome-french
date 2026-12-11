@@ -71,6 +71,7 @@ Other lists:
 * [podcast francais facile](https://www.podcastfrancaisfacile.com/)
 * [Pokelingo](https://pokelingo.io/en/riddle/?lang=fr) - Daily Pokédex reading riddle: read an entry in French and guess the Pokémon in five tries.
 * [OwnSlides](https://ownslides.com/) - Speaking practice with an AI tutor and blind-matched voice calls with other learners, with pronunciation scored word by word.
+* [Qwen3 TTS French](https://qwen3tts.com/fr) - Free browser-based French AI text-to-speech tool for listening comprehension, pronunciation practice, and custom dialogue audio.
 
 ## Courses
 
