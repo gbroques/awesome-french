@@ -71,6 +71,7 @@ Other lists:
 * [podcast francais facile](https://www.podcastfrancaisfacile.com/)
 * [Pokelingo](https://pokelingo.io/en/riddle/?lang=fr) - Daily Pokédex reading riddle: read an entry in French and guess the Pokémon in five tries.
 * [OwnSlides](https://ownslides.com/) - Speaking practice with an AI tutor and blind-matched voice calls with other learners, with pronunciation scored word by word.
+* [Hibota](https://hibota.com/) - Browser extension that shows two subtitles at once on 200+ video and TV sites, including Netflix and YouTube. Free without limit where the site has both languages; AI translation and word lookups have a daily free allowance.
 
 ## Courses
 
