@@ -71,6 +71,7 @@ Other lists:
 * [podcast francais facile](https://www.podcastfrancaisfacile.com/)
 * [Pokelingo](https://pokelingo.io/en/riddle/?lang=fr) - Daily Pokédex reading riddle: read an entry in French and guess the Pokémon in five tries.
 * [OwnSlides](https://ownslides.com/) - Speaking practice with an AI tutor and blind-matched voice calls with other learners, with pronunciation scored word by word.
+* [LingoLore](https://lingolore.app/stories/french/) - Graded French short stories from A1 to C2, each with AI narration and an English translation. Free to read in the browser without an account; the iOS and Android apps add tap-to-translate and vocabulary review, with an optional paid Pro plan.
 
 ## Courses
 
