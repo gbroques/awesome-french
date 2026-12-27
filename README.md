@@ -71,6 +71,7 @@ Other lists:
 * [podcast francais facile](https://www.podcastfrancaisfacile.com/)
 * [Pokelingo](https://pokelingo.io/en/riddle/?lang=fr) - Daily Pokédex reading riddle: read an entry in French and guess the Pokémon in five tries.
 * [OwnSlides](https://ownslides.com/) - Speaking practice with an AI tutor and blind-matched voice calls with other learners, with pronunciation scored word by word.
+* [Loulabi Éveil](https://loulabi.stratimaagency.workers.dev) - Calm vocabulary game for children aged 0 to 3, played together with a parent: everyday objects are named aloud in French, English or Korean. Two actions are free; Premium is €4.99/month.
 
 ## Courses
 
