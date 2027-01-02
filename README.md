@@ -71,6 +71,7 @@ Other lists:
 * [podcast francais facile](https://www.podcastfrancaisfacile.com/)
 * [Pokelingo](https://pokelingo.io/en/riddle/?lang=fr) - Daily Pokédex reading riddle: read an entry in French and guess the Pokémon in five tries.
 * [OwnSlides](https://ownslides.com/) - Speaking practice with an AI tutor and blind-matched voice calls with other learners, with pronunciation scored word by word.
+* [Beeblio](https://beebl.io/) - Reader that generates stories, dialogues and articles from words you already know, with a few new words each time; tap any word for its meaning in context and audio; saved words go into spaced repetition; paste your own text to grade or simplify it to your level.
 
 ## Courses
 
